@@ -1,6 +1,10 @@
-* Contrato
+1.  Contrato
 
-[CONTRATO DE SOFTWARE_FIRMADO](https://github.com/DanielHernandez627/SportManager/files/9440463/CONTRATO.DE.SOFTWARE_FIRMADO.pdf)
+* [CONTRATO DE SOFTWARE](https://github.com/DanielHernandez627/SportManager/files/9440463/CONTRATO.DE.SOFTWARE_FIRMADO.pdf)
 ___
-* Acta de inicio
-* Proyeccion
+2.  Acta de inicio
+
+* [ACTA DE INICIO](https://github.com/DanielHernandez627/SportManager/files/9440466/Acta.de.Inciofirmada.pdf)
+___
+3. Proyeccion
+
