@@ -6,5 +6,5 @@ ___
 
 * [ACTA DE INICIO](https://github.com/DanielHernandez627/SportManager/files/9440466/Acta.de.Inciofirmada.pdf)
 ___
-3. Proyeccion
+3. Cronograma
 
