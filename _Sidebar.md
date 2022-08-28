@@ -1,1 +1,1 @@
-* Planeación
+* [https://github.com/DanielHernandez627/SportManager/wiki/Planeacion](https://github.com/DanielHernandez627/SportManager/wiki/Planeacion)
