@@ -8,5 +8,5 @@ ___
 ___
 3. Cronograma
 
-* [Cronograma SPORT MANAGER](https://github.com/DanielHernandez627/SportManager/files/9449479/Cronograma.SPORT.MANAGER.pdf)
+* [Sport Manager](https://github.com/DanielHernandez627/SportManager/files/9457484/Sport.Manager.pdf)
 
