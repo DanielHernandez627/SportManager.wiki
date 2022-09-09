@@ -1,6 +1,6 @@
 1.  Contrato
 
-[CONTRATO DE SOFTWARE_FIRMADO](https://github.com/DanielHernandez627/SportManager/files/9531448/CONTRATO.DE.SOFTWARE_FIRMADO.pdf.pdf)
+* [CONTRATO DE SOFTWARE_FIRMADO](https://github.com/DanielHernandez627/SportManager/files/9531448/CONTRATO.DE.SOFTWARE_FIRMADO.pdf.pdf)
 ___
 
 2.  Acta de inicio
