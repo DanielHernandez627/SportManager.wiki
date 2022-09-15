@@ -45,7 +45,7 @@ Generación de usuario por de interfaz solicitando los siguientes datos
 </tr>
 <tr>
 <td>Sistema</td> 
-<td>Realizar el envio de notificación via email reiteradamente en el dado caso de que no se realice el cargue del comprobante y la fecha limite de pago se haya superado. reenviando los datos como el valor a cancelar y la fecha limite de pago. Adicional el mensaje recordando que se aplican intereses de mora</td>
+<td>Realizar el envió de notificación vía email reiteradamente en el dado caso de que no se realice el cargue del comprobante y la fecha limite de pago se haya superado. reenviando los datos como el valor a cancelar y la fecha limite de pago. Adicional el mensaje recordando que se aplican intereses de mora</td>
 <td>Daniel Hernandez</td>
 <td>Si</td>
 </tr> 
