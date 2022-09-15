@@ -7,7 +7,7 @@
 </tr> 
 <tr>
 <td>Usuario</td> 
-<td>Creación Login con autenticacion de Token</td> 
+<td>Generacion de sistema de inicio de sesion por medio de credenciales</td> 
 <td>Daniel Hernandez</td>
 <td>Si/No</td>
 </tr>
@@ -39,7 +39,13 @@ Generacion de usuario por de interfaz solicitando los siguientes datos
 </tr>
 <tr>
 <td>Sistema</td> 
-<td>Crear sistema de envío de facturación del mes via email</td>
+<td>Realizar el envio de la facturacion via email con el valor a cancelar y la fecha limite de pago</td>
+<td>Daniel Hernandez</td>
+<td>Si/No</td>
+</tr>
+<tr>
+<td>Sistema</td> 
+<td>Realizar el envio de la facturacion via email con el valor a cancelar y la fecha limite de pago</td>
 <td>Daniel Hernandez</td>
 <td>Si/No</td>
 </tr> 
