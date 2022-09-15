@@ -45,12 +45,13 @@ Generacion de usuario por de interfaz solicitando los siguientes datos
 </tr>
 <tr>
 <td>Sistema</td> 
-<td>Realizar el envio de la facturacion via email con el valor a cancelar y la fecha limite de pago</td>
+<td>Realizar el envio de notificacion via email reiteradamente en el dado caso de que no se realice el cargue del comprobante y la fecha limite de pago se haya superado. reenviando los datos como el valor a cancelar y la fecha limite de pago. Adicional el mensaje recordando que se aplican intereses de mora</td>
 <td>Daniel Hernandez</td>
 <td>Si/No</td>
 </tr> 
-<tr> 
-<td>Crear interfaz para que el usuario pueda configurar el porcentaje interes de mora</td>
+<tr>
+<td>Usuario</td> 
+<td>Generar por interfaz el proceso para que se realice la configuracion el porcentaje interes de mora</td>
 <td>Daniel Hernandez</td>
 <td>Si/No</td>
 </tr> 
