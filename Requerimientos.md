@@ -8,11 +8,9 @@
 <td>
 Creacion Login con autenticacion de Token
 </td> 
-<td>Interfaz de registro de nuevos estudiantes</td> 
 <td>Parcialmente nublado</td> 
 </tr> 
-<tr> 
-<td>Daniel Hernandez</td>
+<td>Interfaz de registro de nuevos estudiantes</td> 
 <td>Daniel Hernandez</td> 
 <td>17°C</td> 
 </tr> 
