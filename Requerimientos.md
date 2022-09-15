@@ -28,4 +28,9 @@
 <td>Daniel Hernandez</td>
 <td>Si/No</td>
 </tr> 
+<tr> 
+<td>Crear interfaz para que el usuario pueda configurar el interes de mora</td>
+<td>Daniel Hernandez</td>
+<td>Si/No</td>
+</tr> 
 </table>
