@@ -7,7 +7,7 @@
 <tr> 
 <td>Creacion Login con autenticacion de Token</td> 
 <td>Daniel Hernandez</td>
-<td>Parcialmente nublado</td> 
+<td>Si/No</td>
 </tr> 
 <td>Crear interfaz de registro de nuevos estudiantes</td> 
 <td>Daniel Hernandez</td> 
