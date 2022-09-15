@@ -5,18 +5,27 @@
 <th>Aprovado</th>
 </tr> 
 <tr> 
-<td>
-Creacion Login con autenticacion de Token
-</td> 
+<td>Creacion Login con autenticacion de Token</td> 
+<td>Daniel Hernandez</td>
 <td>Parcialmente nublado</td> 
 </tr> 
-<td>Interfaz de registro de nuevos estudiantes</td> 
+<td>Crear interfaz de registro de nuevos estudiantes</td> 
 <td>Daniel Hernandez</td> 
-<td>17°C</td> 
+<td>Si/No</td>
 </tr> 
 <tr> 
+<td>Crear interfaz para listar estudiantes dependiendo la categoria y edad</td>
+<td>Daniel Hernandez</td>
 <td>Si/No</td>
+</tr> 
+<tr> 
+<td>Crear interfaz de pago en donde se pueda realizar el cargue de un comprobante de pago </td>
+<td>Daniel Hernandez</td>
 <td>Si/No</td>
-<td>S 16 km/h</td> 
+</tr>
+<tr> 
+<td>Crear sistema de envio de facturacion del mes via email</td>
+<td>Daniel Hernandez</td>
+<td>Si/No</td>
 </tr> 
 </table>
