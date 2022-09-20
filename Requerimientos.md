@@ -7,13 +7,13 @@
 </tr> 
 <tr>
 <td>Usuario</td> 
-<td>Generación de sistema de inicio de sesión por medio de credenciales</td> 
+<td>Creacion de un sistema de inicio de sesión por medio de usario y contrasena, en el caso de que sean incorrectas se solicitara se ingresen nuevamente por una notificacion emergente. si son correctas sera redirigido al menu principal</td> 
 <td>Daniel Hernandez</td>
 <td>Si</td>
 </tr>
 <td>Usuario</td> 
 <td>
-Generación de usuario por de interfaz solicitando los siguientes datos
+Registro de usuario por medio de una interfaz solicitando los siguientes datos
 <ul>
 <li>Tipo de documento de identidad y numero</li>
 <li>Fecha de nacimiento</li>
@@ -27,13 +27,13 @@ Generación de usuario por de interfaz solicitando los siguientes datos
 </tr> 
 <tr>
 <td>Usuario</td> 
-<td>Generación de informe en listado de usuarios con filtros solicitados por el usuario que son: edad y fecha de inscripcion</td>
+<td>Mostrar un informe en listado con toda la informacion de los usuarios usando los filtros solicitados por el usuario que son: edad y fecha de inscripcion</td>
 <td>Daniel Hernandez</td>
 <td>Si</td>
 </tr> 
 <tr>
 <td>Usuario</td> 
-<td>Realizar el cargue del comprobante de pago por medio de un interfaz donde muestre los datos del usuario al que se le esta asignando el pago</td>
+<td>Realizar el cargue del comprobante de pago en formato JPG o PFD por medio de un interfaz donde muestre los datos del usuario al que se le esta asignando el pago</td>
 <td>Daniel Hernandez</td>
 <td>Si</td>
 </tr>
@@ -51,7 +51,7 @@ Generación de usuario por de interfaz solicitando los siguientes datos
 </tr> 
 <tr>
 <td>Usuario</td> 
-<td>Generar por interfaz el proceso para que se realice la configuración el porcentaje interes de mora</td>
+<td>Configurar por medio de una interfaz el proceso para que se realice la configuración del porcentaje interes de mora paralos usuarios en ciertos periodos ya sea mensual o anual</td>
 <td>Daniel Hernandez</td>
 <td>Si</td>
 </tr> 
