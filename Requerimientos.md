@@ -7,7 +7,7 @@
 </tr> 
 <tr>
 <td>Usuario</td> 
-<td>Creacion de un sistema de inicio de sesión por medio de usario y contrasena, en el caso de que sean incorrectas se solicitara se ingresen nuevamente por una notificacion emergente. si son correctas sera redirigido al menu principal</td> 
+<td>Creacion de un sistema de inicio de sesión por medio de usario y contraseña, en el caso de que sean incorrectas se solicitara se ingresen nuevamente por una notificacion emergente. si son correctas sera redirigido al menu principal</td> 
 <td>Daniel Hernandez</td>
 <td>Si</td>
 </tr>
