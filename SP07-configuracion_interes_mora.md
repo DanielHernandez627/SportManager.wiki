@@ -14,7 +14,7 @@ ___
 </tr>
 <tr>
 <td>Nombre</td>
-<td>Cargue comprobante de pago</td>
+<td>Configuración interés de mora</td>
 </tr>
 <tr>
 <td>Descripción</td>
