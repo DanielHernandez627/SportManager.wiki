@@ -50,7 +50,11 @@ SP05
 <td>[x] Alta- Media- Baja</td>
 </tr>
 <tr>
-<td>SP06</td>
+<td>
+<a href="https://github.com/DanielHernandez627/SportManager/wiki/SP06-Notificaciones_Mora">
+SP06
+</a>
+</td>
 <td>Realizar envio de notificacion por mora</td>
 <td>[x] Alta- Media- Baja</td>
 </tr>
