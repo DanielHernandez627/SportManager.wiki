@@ -43,3 +43,30 @@ El usuario digitara el correo y la contraseña que haya asignado al momento de r
 <td>N/A</td>
 </tr>
 </table>
+
+Flujo
+___
+<table>
+<tr>
+<th>Campo</th>
+<th>Información</th>
+</tr>
+<tr>
+<td>Autor</td>
+<td>Daniel Hernandez 26-09-2022</td>
+</tr>
+</table>
+
+Flujo Alterno
+___
+<table>
+<tr>
+<th>Campo</th>
+<th>Información</th>
+</tr>
+<tr>
+<td>Autor</td>
+<td>Daniel Hernandez 26-09-2022</td>
+</tr>
+</table>
+
