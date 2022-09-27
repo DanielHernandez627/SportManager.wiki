@@ -14,27 +14,27 @@ ___
 </tr>
 <tr>
 <td>Nombre</td>
-<td>Registro de Usuario</td>
+<td>Cargue comprobante de pago</td>
 </tr>
 <tr>
 <td>Descripción</td>
 <td>
-Realizar la muestra de todos los datos del usuario.
+Realizar el cargue de una copia del comprobante de pago ya sea en formato PDF o JPG para afectuar el pago en el sistema
 </td>
 </tr>
 <tr>
 <td>Datos entrada</td>
 <td>
-edad y fecha de inscripcion
+Archivo PDF o JPG
 </td>
 </tr>
 <tr>
 <td>Datos de salida</td>
-<td>Todos los datos del usuario</td>
+<td>Mensaje de confirmacion</td>
 </tr>
 <tr>
 <td>Requerimiento base</td>
-<td>SP03</td>
+<td>SP04</td>
 </tr>
 <tr>
 <td>Precondiciones</td>
@@ -54,16 +54,16 @@ ___
 <th>Sistema</th>
 </tr>
 <tr>
-<td>1.Digitar parametros de entrada</td>
+<td>1.Seleccionar y Subir archivo</td>
 <td> </td>
 </tr>
 <tr>
 <td> </td>
-<td>2.Verificaciones de datos ingresados</td>
+<td>2.Verificaciones formato del archivo cargado</td>
 </tr>
 <tr>
 <td> </td>
-<td>3.Retorno y muestra de informacion en la interfaz</td>
+<td>3.Mensaje emergente "Comprobante recibido"</td>
 </tr>
 </table>
 
@@ -75,11 +75,7 @@ ___
 <th>Solucion</th>
 </tr>
 <tr>
-<td>3.Parametros no validos</td>
-<td>3.1 verificar datos ingresados</td>
-</tr>
-<tr>
-<td> </td>
-<td>3.2 Mensaje emergente "Usuario o Usiarios sin informacion"</td>
+<td>3.Formato no valido</td>
+<td>3.1 Mensaje emergente "Formato no valido verifique que sea PDF o JPG"</td>
 </tr>
 </table>
