@@ -1,4 +1,4 @@
-<h3>Cargue de comprobante de pago</h3>
+<h3>Envio de Facturacion via email</h3>
 
 Identificación
 ___
@@ -14,27 +14,27 @@ ___
 </tr>
 <tr>
 <td>Nombre</td>
-<td>Cargue comprobante de pago</td>
+<td>Envio de facturacion</td>
 </tr>
 <tr>
 <td>Descripción</td>
 <td>
-Realizar el cargue de una copia del comprobante de pago ya sea en formato PDF o JPG para afectuar el pago en el sistema
+Realizar el envio de la facturacion 
 </td>
 </tr>
 <tr>
 <td>Datos entrada</td>
 <td>
-Archivo PDF o JPG
+N/A
 </td>
 </tr>
 <tr>
 <td>Datos de salida</td>
-<td>Mensaje de confirmacion</td>
+<td>Correo electronico con todos los datos de la facturacion</td>
 </tr>
 <tr>
 <td>Requerimiento base</td>
-<td>SP04</td>
+<td>SP05</td>
 </tr>
 <tr>
 <td>Precondiciones</td>
