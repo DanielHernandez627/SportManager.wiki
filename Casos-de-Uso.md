@@ -37,7 +37,7 @@ SP03
 SP04
 </a>
 </td>
-<td>Realizar proceso de comprobante de pago</td>
+<td>Realizar proceso de cargue del comprobante de pago</td>
 <td>[x] Alta- Media- Baja</td>
 </tr>
 <tr>
