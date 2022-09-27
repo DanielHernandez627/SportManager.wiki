@@ -8,5 +8,7 @@ ___
 <th>Campo</th>
 <th>Información</th>
 </tr>
+<tr>
 <td></td>
+</tr>
 </table>
