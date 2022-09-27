@@ -19,22 +19,22 @@ ___
 <tr>
 <td>Descripción</td>
 <td>
-Realizar el cargue de una copia del comprobante de pago ya sea en formato PDF o JPG para afectuar el pago en el sistema
+Realizar el proceso de envió de un correo electrónico en el tiempo que establezca el usuario informando al cliente que se encuentra en mora
 </td>
 </tr>
 <tr>
 <td>Datos entrada</td>
 <td>
-Archivo PDF o JPG
+N/A
 </td>
 </tr>
 <tr>
 <td>Datos de salida</td>
-<td>Mensaje de confirmacion</td>
+<td>Email con datos de pago y notificaciones de mora</td>
 </tr>
 <tr>
 <td>Requerimiento base</td>
-<td>SP04</td>
+<td>SP06</td>
 </tr>
 <tr>
 <td>Precondiciones</td>
@@ -54,28 +54,7 @@ ___
 <th>Sistema</th>
 </tr>
 <tr>
-<td>1.Seleccionar y Subir archivo</td>
 <td> </td>
-</tr>
-<tr>
-<td> </td>
-<td>2.Verificaciones formato del archivo cargado</td>
-</tr>
-<tr>
-<td> </td>
-<td>3.Mensaje emergente "Comprobante recibido"</td>
-</tr>
-</table>
-
-Flujo Alterno
-___
-<table>
-<tr>
-<th>Paso</th>
-<th>Solucion</th>
-</tr>
-<tr>
-<td>3.Formato no valido</td>
-<td>3.1 Mensaje emergente "Formato no valido verifique que sea PDF o JPG"</td>
+<td>1.Realizar el envió del correo electrónico con los datos de pago</td>
 </tr>
 </table>
