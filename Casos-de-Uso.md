@@ -1,1 +1,42 @@
-a
+<table>
+<tr>
+<th>Código</th>
+<th>Nombre corto</th>
+<th>Prioridad</th>
+</tr>
+<tr>
+<td>SP01</td>
+<td>Sistema de inicio de sesion</td>
+<td>[x] Alta- Media- Baja</td>
+</tr>
+<tr>
+<td>SP02</td>
+<td>Sistema de registro de usuario</td>
+<td>[x] Alta- Media- Baja</td>
+</tr>
+<tr>
+<td>SP03</td>
+<td>Realizar informe de todos los datos</td>
+<td>Alta- [x] Media- Baja</td>
+</tr>
+<tr>
+<td>SP04</td>
+<td>Realizar proceso de comprobante de pago</td>
+<td>[x] Alta- Media- Baja</td>
+</tr>
+<tr>
+<td>SP05</td>
+<td>Realizar envio de facturacion via email</td>
+<td>[x] Alta- Media- Baja</td>
+</tr>
+<tr>
+<td>SP06</td>
+<td>Realizar envio de notificacion por mora</td>
+<td>[x] Alta- Media- Baja</td>
+</tr>
+<tr>
+<td>SP07</td>
+<td>Configurar porcentajes de intereses de mora</td>
+<td>[x] Alta- Media- Baja</td>
+</tr>
+</table>
