@@ -32,7 +32,11 @@ SP03
 <td>Alta- [x] Media- Baja</td>
 </tr>
 <tr>
-<td>SP04</td>
+<td>
+<a href="https://github.com/DanielHernandez627/SportManager/wiki/SP04-Cargue_Comprobante">
+SP04
+</a>
+</td>
 <td>Realizar proceso de comprobante de pago</td>
 <td>[x] Alta- Media- Baja</td>
 </tr>
