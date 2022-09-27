@@ -14,7 +14,11 @@ SP01
 <td>[x] Alta- Media- Baja</td>
 </tr>
 <tr>
-<td>SP02</td>
+<td>
+<a href="https://github.com/DanielHernandez627/SportManager/wiki/SP02-Registro_Usuario">
+SP02
+</a>
+</td>
 <td>Sistema de registro de usuario</td>
 <td>[x] Alta- Media- Baja</td>
 </tr>
