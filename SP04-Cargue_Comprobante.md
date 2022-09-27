@@ -75,7 +75,7 @@ ___
 <th>Solucion</th>
 </tr>
 <tr>
-<td>3.Formato no valido</td>
-<td>3.1 Mensaje emergente "Formato no valido verifique que sea PDF o JPG"</td>
+<td>1.Formato no valido</td>
+<td>1.1 Mensaje emergente "Formato no valido verifique que sea PDF o JPG"</td>
 </tr>
 </table>
