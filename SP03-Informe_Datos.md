@@ -1,4 +1,4 @@
-<h3></h3>
+<h3>Informe de Usuario</h3>
 
 Identificación
 ___
@@ -19,28 +19,22 @@ ___
 <tr>
 <td>Descripción</td>
 <td>
-El usuario digitara digitara los parametros solicitados por el cliente.
+Realizar la muestra de todos los datos del usuario.
 </td>
 </tr>
 <tr>
 <td>Datos entrada</td>
 <td>
-<ul>
-<li>Tipo de documento de identidad y numero</li>
-<li>Fecha de nacimiento</li>
-<li>Estatura</li>
-<li>Peso</li>
-<li>Genero</li>
-</ul>
+edad y fecha de inscripcion
 </td>
 </tr>
 <tr>
 <td>Datos de salida</td>
-<td>Mensaje de registro correcto</td>
+<td>Todos los datos del usuario</td>
 </tr>
 <tr>
 <td>Requerimiento base</td>
-<td>SP02</td>
+<td>SP03</td>
 </tr>
 <tr>
 <td>Precondiciones</td>
