@@ -58,7 +58,7 @@ SP06
 <td>Realizar envio de notificacion por mora</td>
 <td>[x] Alta- Media- Baja</td>
 </tr>
-<tr>https://github.com/DanielHernandez627/SportManager/wiki/SP07-configuracion_interes_mora
+<tr>
 <td>
 <a href="https://github.com/DanielHernandez627/SportManager/wiki/SP07-configuracion_interes_mora">
 SP07
