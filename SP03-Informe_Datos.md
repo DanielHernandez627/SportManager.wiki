@@ -75,11 +75,11 @@ ___
 <th>Solucion</th>
 </tr>
 <tr>
-<td>3.Registro incorrecto datos existentes</td>
-<td>3.1 verificar datos ingresados y generar el registro nuevamente con las correcciones</td>
+<td>3.Parametros no validos</td>
+<td>3.1 verificar datos ingresados</td>
 </tr>
 <tr>
 <td> </td>
-<td>3.2 Mensaje emergente "Datos incorrectos"</td>
+<td>3.2 Mensaje emergente "Usuario o Usiarios sin informacion"</td>
 </tr>
 </table>
