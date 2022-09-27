@@ -19,22 +19,22 @@ ___
 <tr>
 <td>Descripción</td>
 <td>
-Realizar el cargue de una copia del comprobante de pago ya sea en formato PDF o JPG para afectuar el pago en el sistema
+Configurar por medio de una interfaz el porcentaje de interés que se le cobra a los usuarios ya sea mensual o anual. 
 </td>
 </tr>
 <tr>
 <td>Datos entrada</td>
 <td>
-Archivo PDF o JPG
+Valor del porcentaje
 </td>
 </tr>
 <tr>
 <td>Datos de salida</td>
-<td>Mensaje de confirmacion</td>
+<td>N/A</td>
 </tr>
 <tr>
 <td>Requerimiento base</td>
-<td>SP04</td>
+<td>SP07</td>
 </tr>
 <tr>
 <td>Precondiciones</td>
@@ -54,16 +54,16 @@ ___
 <th>Sistema</th>
 </tr>
 <tr>
-<td>1.Seleccionar y Subir archivo</td>
+<td>1.Ingresar al menú y digitar el porcentaje</td>
 <td> </td>
 </tr>
 <tr>
 <td> </td>
-<td>2.Verificaciones formato del archivo cargado</td>
+<td>2.Realizar el registro en la base de datos del porcentaje ingresado por el usuario</td>
 </tr>
 <tr>
 <td> </td>
-<td>3.Mensaje emergente "Comprobante recibido"</td>
+<td>3.Mensaje emergente "Porcentaje de interés ingresado"</td>
 </tr>
 </table>
 
@@ -75,7 +75,7 @@ ___
 <th>Solucion</th>
 </tr>
 <tr>
-<td>3.Formato no valido</td>
-<td>3.1 Mensaje emergente "Formato no valido verifique que sea PDF o JPG"</td>
+<td>1.Formato no valido</td>
+<td>1.1 Mensaje emergente "Porcentaje de interés no es valido"</td>
 </tr>
 </table>
