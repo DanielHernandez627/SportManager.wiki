@@ -59,11 +59,11 @@ ___
 </tr>
 <tr>
 <td> </td>
-<td>2.Verificaciones de datos ingresados y que el usuario ya no se encuentre registrado</td>
+<td>2.Verificaciones de datos ingresados</td>
 </tr>
 <tr>
 <td> </td>
-<td>3.Redireccion al menu principal de usuario deportivo</td>
+<td>3.Retorno y muestra de informacion en la interfaz</td>
 </tr>
 </table>
 
