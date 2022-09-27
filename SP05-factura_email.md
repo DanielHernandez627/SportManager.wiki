@@ -54,28 +54,11 @@ ___
 <th>Sistema</th>
 </tr>
 <tr>
-<td>1.Seleccionar y Subir archivo</td>
 <td> </td>
-</tr>
-<tr>
-<td> </td>
-<td>2.Verificaciones formato del archivo cargado</td>
+<td>1.Envio de datos de facturacion via email</td>
 </tr>
 <tr>
 <td> </td>
-<td>3.Mensaje emergente "Comprobante recibido"</td>
-</tr>
-</table>
-
-Flujo Alterno
-___
-<table>
-<tr>
-<th>Paso</th>
-<th>Solucion</th>
-</tr>
-<tr>
-<td>3.Formato no valido</td>
-<td>3.1 Mensaje emergente "Formato no valido verifique que sea PDF o JPG"</td>
+<td> 3.Mensaje emergente "Facturacion enviada"</td>
 </tr>
 </table>
