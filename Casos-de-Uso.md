@@ -41,7 +41,11 @@ SP04
 <td>[x] Alta- Media- Baja</td>
 </tr>
 <tr>
-<td>SP05</td>
+<td>
+<a href="https://github.com/DanielHernandez627/SportManager/wiki/SP05-factura_email">
+SP05
+</a>
+</td>
 <td>Realizar envio de facturacion via email</td>
 <td>[x] Alta- Media- Baja</td>
 </tr>
