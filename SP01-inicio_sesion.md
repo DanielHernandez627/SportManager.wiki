@@ -48,12 +48,20 @@ Flujo
 ___
 <table>
 <tr>
-<th>Campo</th>
-<th>Información</th>
+<th>Actor</th>
+<th>Sistema</th>
 </tr>
 <tr>
-<td>Autor</td>
-<td>Daniel Hernandez 26-09-2022</td>
+<td>1.Digitar parametros de entrada</td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td>2.Verificaciones de correo y contraseña</td>
+</tr>
+<tr>
+<td> </td>
+<td>3.Redireccion al menu principal</td>
 </tr>
 </table>
 
@@ -61,12 +69,20 @@ Flujo Alterno
 ___
 <table>
 <tr>
-<th>Campo</th>
-<th>Información</th>
+<th>Paso</th>
+<th>Solucion</th>
 </tr>
 <tr>
-<td>Autor</td>
-<td>Daniel Hernandez 26-09-2022</td>
+<td>3.Credenciales incorrectas</td>
+<td>3.1 Ingresar credenciales nuevamente o solicitar el registro del usuario en caso de no existir</td>
+</tr>
+<tr>
+<td> </td>
+<td>3.2 solicitar el registro del usuario en caso de no existir</td>
+</tr>
+<tr>
+<td> </td>
+<td>3.3 Mensaje emergente "Datos incorrectos"</td>
 </tr>
 </table>
 
