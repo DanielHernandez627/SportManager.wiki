@@ -59,6 +59,6 @@ ___
 </tr>
 <tr>
 <td> </td>
-<td> 3.Mensaje emergente "Facturacion enviada"</td>
+<td> 2.Mensaje emergente "Facturacion enviada"</td>
 </tr>
 </table>
