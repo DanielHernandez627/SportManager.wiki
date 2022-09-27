@@ -1,4 +1,4 @@
-a<h3>Registro de Usuario</h3>
+<h3></h3>
 
 Identificación
 ___
