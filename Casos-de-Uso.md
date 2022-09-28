@@ -10,7 +10,7 @@
 SP01
 </a>
 </td>
-<td>Sistema de inicio de sesion</td>
+<td>Realizar inicio de sesion</td>
 <td>[x] Alta- Media- Baja</td>
 </tr>
 <tr>
@@ -19,7 +19,7 @@ SP01
 SP02
 </a>
 </td>
-<td>Sistema de registro de usuario</td>
+<td>Realizar registro de usuario</td>
 <td>[x] Alta- Media- Baja</td>
 </tr>
 <tr>
