@@ -28,7 +28,7 @@ SP02
 SP03
 </a>
 </td>
-<td>Realizar informe de todos los datos</td>
+<td>Realizar informe de todos los datos del usuario</td>
 <td>Alta- [x] Media- Baja</td>
 </tr>
 <tr>
