@@ -1,4 +1,4 @@
-<h3>Informe de Usuario</h3>
+<h3>Realizar informe de Usuario</h3>
 
 Identificación
 ___
