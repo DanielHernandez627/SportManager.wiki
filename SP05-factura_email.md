@@ -1,4 +1,4 @@
-<h3>Envio de Facturacion via email</h3>
+<h3>Realizar envió de Facturación vía email</h3>
 
 Identificación
 ___
@@ -30,7 +30,7 @@ N/A
 </tr>
 <tr>
 <td>Datos de salida</td>
-<td>Correo electronico con todos los datos de la facturacion</td>
+<td>Correo electrónico con todos los datos de la facturación</td>
 </tr>
 <tr>
 <td>Requerimiento base</td>
@@ -55,10 +55,10 @@ ___
 </tr>
 <tr>
 <td> </td>
-<td>1.Envio de datos de facturacion via email</td>
+<td>1.Envio de datos de facturación vía email</td>
 </tr>
 <tr>
 <td> </td>
-<td> 2.Mensaje emergente "Facturacion enviada"</td>
+<td> 2.Mensaje emergente "Facturación enviada"</td>
 </tr>
 </table>
