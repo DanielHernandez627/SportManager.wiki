@@ -1,4 +1,4 @@
-<h3>Notificación de mora</h3>
+<h3>Realizar envió de notificación de mora</h3>
 
 Identificación
 ___
@@ -10,7 +10,7 @@ ___
 </tr>
 <tr>
 <td>Autor</td>
-<td>Daniel Hernandez 26-09-2022</td>
+<td>Daniel Hernández 26-09-2022</td>
 </tr>
 <tr>
 <td>Nombre</td>
