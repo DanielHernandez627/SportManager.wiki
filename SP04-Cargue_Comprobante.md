@@ -1,4 +1,4 @@
-<h3>Cargue de comprobante de pago</h3>
+<h3>Realizar cargue de comprobante de pago</h3>
 
 Identificación
 ___
