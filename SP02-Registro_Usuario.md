@@ -1,4 +1,4 @@
-<h3>Registro de Usuario</h3>
+<h3>Realizar registro de Usuario</h3>
 
 Identificación
 ___
