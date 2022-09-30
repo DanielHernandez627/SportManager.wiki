@@ -1,4 +1,4 @@
-<h3>Inicio de sesion</h3>
+<h3>Realizar inicio de sesión</h3>
 
 Identificación
 ___
@@ -10,11 +10,11 @@ ___
 </tr>
 <tr>
 <td>Autor</td>
-<td>Daniel Hernandez 26-09-2022</td>
+<td>Daniel Hernández 26-09-2022</td>
 </tr>
 <tr>
 <td>Nombre</td>
-<td>Inicio de Sesion</td>
+<td>Inicio de Sesión</td>
 </tr>
 <tr>
 <td>Descripción</td>
@@ -24,7 +24,7 @@ El usuario digitara el correo y la contraseña que haya asignado al momento de r
 </tr>
 <tr>
 <td>Datos entrada</td>
-<td>Correo electronico y contraseña</td>
+<td>Correo electrónico y contraseña</td>
 </tr>
 <tr>
 <td>Datos de salida</td>
@@ -82,7 +82,7 @@ ___
 </tr>
 <tr>
 <td> </td>
-<td>3.3 Mensaje emergente "Datos incorrectos"</td>
+<td>3.3 Mensaje emergente "Datos incorrectos" se mantiene la misma pantalla</td>
 </tr>
 </table>
 
