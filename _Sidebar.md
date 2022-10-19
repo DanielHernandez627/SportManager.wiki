@@ -1,3 +1,5 @@
+Planeación
+
 * [Planeacion](https://github.com/DanielHernandez627/SportManager/wiki/Planeacion)
 
 Analisis
