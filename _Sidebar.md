@@ -1,6 +1,7 @@
 Planeación
 
 * [Contrato](https://github.com/DanielHernandez627/SportManager/wiki/Contrato)
+* [Acta de Inicio](https://github.com/DanielHernandez627/SportManager/wiki/Acta-de-Inicio)
 
 Analisis
 
