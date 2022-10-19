@@ -33,7 +33,7 @@ Registro de usuario por medio de una interfaz solicitando los siguientes datos
 </tr> 
 <tr>
 <td>Usuario</td> 
-<td>Realizar el cargue del comprobante de pago en formato JPG o PFD por medio de un interfaz donde muestre los datos del usuario al que se le esta asignando el pago</td>
+<td>Realizar el cargue del comprobante de pago en formato JPG o PDF por medio de un interfaz donde muestre los datos del usuario al que se le esta asignando el pago</td>
 <td>Daniel Hernandez</td>
 <td>Si</td>
 </tr>
