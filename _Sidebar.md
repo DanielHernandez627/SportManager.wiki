@@ -16,6 +16,6 @@ Analisis
 
 * [Diagrama de casos de uso](https://github.com/DanielHernandez627/SportManager/wiki/Diagrama-casos-de-uso)
 
-Diseñp
+Diseño
 
 * [Diagrama de Conceptos](https://github.com/DanielHernandez627/SportManager/wiki/Diagrama-de-Conceptos)
