@@ -3,3 +3,5 @@ Se debe realizar la creación de una aplicación web para la gestión de una esc
 Daniel Alejandro Hernández Cárdenas
 
 Universidad Central 
+
+danielalejandro627@gmail.com
