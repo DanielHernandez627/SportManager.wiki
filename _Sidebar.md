@@ -18,4 +18,4 @@ Analisis
 
 Diseño
 
-* [Diagrama de Conceptos](https://github.com/DanielHernandez627/SportManager/wiki/Diagrama-de-Conceptos)
+* [Diagrama de Dominio](https://github.com/DanielHernandez627/SportManager/wiki/Diagrama-de-Dominio)
