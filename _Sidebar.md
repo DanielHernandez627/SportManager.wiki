@@ -19,3 +19,5 @@ Analisis
 Diseño
 
 * [Diagrama de Dominio](https://github.com/DanielHernandez627/SportManager/wiki/Diagrama-de-Dominio)
+
+* [Modelo relacional ](https://github.com/DanielHernandez627/SportManager/wiki/Modelo_entidad_relacion)
